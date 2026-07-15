@@ -1,2 +1,1 @@
 # Website
-if i just keep writing whateve this is will it actually track my time lets see if this works it has not passed 2 minutes yet does it think im not coding or something or has it not even reached 1 minute and its just really slow or is the stepper just not consistent please tell me if this actually works or not come on just tick up by one minute its still only at 1 minute i just give up
